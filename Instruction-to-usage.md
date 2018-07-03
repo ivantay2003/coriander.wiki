@@ -1,6 +1,6 @@
 Welcome to the coriander wiki!
 
-Current in place
+Alpha build
 ----------------
 
 Initialization 
